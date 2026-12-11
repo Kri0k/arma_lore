@@ -345,6 +345,7 @@ const EVENTS = [
   {y:'18 июля 2032', t:'Пока ПЗРК', d:'Сразу после конца предыдущей миссии, еще не успевший вернуться отряд сразу выдергивают на следующее задание. Троицу забрасывают в тыл врага Польских войск, чтобы подорвать конвой с ПЗРК.', event_byepzrk:true},
   {y:'29 июля 2032', t:'Невидимая рука', d:'Концепция суперсолдат себя полностью оправдала! Сначала венгерский театр, затем диверсия в Польше, прорыв под Румынией и колонна под Варшавой. Во всех операциях, в которых применялись бойцы - успех неминуемо преследовал их. Теперь отряду "Богомол" вновь предстоит забраться в Польшу. Чтобы обеспечить успешный штурм в западной части страны, на позиции был выведен отряд с двумя САУ. Им предстоит отстрелять укрепления и технику противника, а затем поддержать штурм.', event_invisiblehand:true},
   {y:'01 августа 2032', t:'Роадмуви', d:'Польша почти полностью под контролем России. Оставшиеся войска отступают на территорию Германии. Однако, чем дальше ВСРФ заходят, тем сложнее становится логистика. Для решения этой проблемы наспех возводятся железнодорожные пути и прокладываются авиамосты для снабжения наиболее удаленных точек. Для закрытия котла под Вроцлавом требуется снаряжение, которое прибыло на ближайший аэродром. Однако, простой сухопутный конвой все еще рискован, так как партизаны противника любят подрывать грузовики. Поэтому, груз повезут суперсолдаты', event_roadmovie:true},
+  {y:'08 мая 2033', t:'СМЕРть Шпионам', d:'Для противодействия разведывательной деятельности в своем тылу, а также для хирургически точной диверсионной работы в тылу врага, штаб ГССР учредил Особый Государственный Отдел Безопасности Военной Полиции Росгвардии. В состав подразделения вошли самые опытные, обученные и эффективные бойцы со всей страны. Отряд таких специалистов отправили в Рошен для противодействия диверсионной деятельности противника и расследования атаки на склад ГСН. Возможно, им придется найти предателя в рядах ВС РФ'},
   {y:'-', t:'Перерыв', d:'Главная сюжетная линия приостановлена для технической коррекции', future: true}
 ];
 
@@ -707,7 +708,7 @@ function pageHome(){
 function pageGlobal(){
   const items = EVENTS.map(e=>{
     if(e.future) return `<li class="ev future"><div class="card"><div class="yr">${e.y}<span class="badge">Текущее событие</span></div><h3>${e.t}</h3><p>${e.d}</p></div></li>`;
-    if(e.nafofuture) return `<li class="ev nafofuture"><div class="card"><div class="yr">${e.y}<span class="badge">Текущее событие</span><span class="badge">NAFO DLC</span></div><h3>${e.t}</h3><p>${e.d}</p></div></li>`;
+    if(e.nafofuture) return `<li class="ev nafofuture"><div class="card"><div class="yr">${e.y}<span class="badge">Текущее событие</span><span class="badge">DLC</span></div><h3>${e.t}</h3><p>${e.d}</p></div></li>`;
     if(e.event_hungarianpie) return `<li class="ev now"><div class="card">
       <div class="yr">${e.y}<span class="badge">Ивент</span></div>
       <h3>${e.t}</h3><p>${e.d}</p>
@@ -740,11 +741,11 @@ function pageGlobal(){
       <h3>${e.t}</h3><p>${e.d}</p>
       <button class="btn dl-toggle" type="button" aria-expanded="false" aria-controls="dl-list">⇩ Материалы события</button>
       <div class="dl dl-list" hidden>
-        <div class="row"><div><b>Файл миссии</b><small>roadmovie.zip · Сохранение миссии и сборка модов</small></div><a class="btn ghost" type="button" href="missions/main/invisible_hand/invisible_hand.zip">Скачать</a></div>
+        <div class="row"><div><b>Файл миссии</b><small>roadmovie.zip · Сохранение миссии и сборка модов</small></div><a class="btn ghost" type="button" href="missions/main/roadmovie/roadmovie.zip">Скачать</a></div>
         <div class="row"><img src="missions/main/roadmovie/h (1).jpg"><img src="missions/main/roadmovie/h (2).jpg"><img src="missions/main/roadmovie/h (3).jpg"><img src="missions/main/roadmovie/h (4).jpg"><img src="missions/main/roadmovie/h (5).jpg"><img src="missions/main/roadmovie/h (6).jpg"><img src="missions/main/roadmovie/h (7).jpg"><img src="missions/main/roadmovie/h (8).jpg"><img src="missions/main/roadmovie/h (9).jpg"><img src="missions/main/roadmovie/h (10).jpg"><img src="missions/main/roadmovie/h (11).jpg"><img src="missions/main/roadmovie/h (12).jpg"><img src="missions/main/roadmovie/h (13).jpg"><img src="missions/main/roadmovie/h (14).jpg"><img src="missions/main/roadmovie/h (15).jpg"><img src="missions/main/roadmovie/h (16).jpg"><img src="missions/main/roadmovie/h (17).jpg"><img src="missions/main/roadmovie/h (18).jpg"><img src="missions/main/roadmovie/h (19).jpg"><img src="missions/main/roadmovie/h (20).jpg"><img src="missions/main/roadmovie/h (21).jpg"><img src="missions/main/roadmovie/h (22).jpg"><img src="missions/main/roadmovie/h (23).jpg"><img src="missions/main/roadmovie/h (24).jpg"><img src="missions/main/roadmovie/h (25).jpg"><img src="missions/main/roadmovie/h (26).jpg"><img src="missions/main/roadmovie/h (27).jpg"><img src="missions/main/roadmovie/h (28).jpg"><img src="missions/main/roadmovie/h (29).jpg"><img src="missions/main/roadmovie/h (30).jpg"><img src="missions/main/roadmovie/h (31).jpg"><img src="missions/main/roadmovie/h (32).jpg"><img src="missions/main/roadmovie/h (33).jpg"><img src="missions/main/roadmovie/h (34).jpg"></div>
     </div></li>`;
     if(e.nafo_polishwalk) return `<li class="ev nafo"><div class="card">
-      <div class="yr">${e.y}<span class="badge">NAFO DLC</span></div>
+      <div class="yr">${e.y}<span class="badge">DLC</span></div>
       <h3>${e.t}</h3><p>${e.d}</p>
       <button class="btn dl-toggle" type="button" aria-expanded="false" aria-controls="dl-list">⇩ Материалы события</button>
       <div class="dl dl-list" hidden>
